@@ -70,26 +70,23 @@ Qwen4-35B-A3B가 공개된 날부터 8일 동안, **GPU 한 장(RTX PRO 5000 48G
 ## 어디에 썼나
 
 ```mermaid
-flowchart LR
-    Q["Qwen4-35B-A3B<br/>GPU1 · 1M 맥락"]
+flowchart TB
     subgraph SVC["서비스"]
+      direction LR
       A["신의눈<br/>조사·지식 그래프·보고서"]
-      S["사주 상담 웹·앱 시제품"]
+      S["사주 상담<br/>웹·앱 시제품"]
       M["SoundLab<br/>음악 프롬프트 보강"]
       T["업무 지도<br/>대화 → 업무 그래프"]
     end
+    Q["Qwen4-35B-A3B · GPU1 · 1M 맥락"]
     subgraph DEV["개발"]
+      direction LR
       O["OpenCode<br/>코딩 에이전트"]
-      B["Bridge<br/>웹에서 에이전트 세션"]
-      G["게임 3D 인물 작업<br/>(에이전트·그림 판정)"]
+      B["Bridge<br/>웹 에이전트 세션"]
+      G["게임 3D 인물<br/>에이전트·그림 판정"]
     end
-    A --> Q
-    S --> Q
-    M --> Q
-    T --> Q
-    O --> Q
-    B --> Q
-    G --> Q
+    SVC --> Q
+    DEV --> Q
 ```
 
 ```mermaid
