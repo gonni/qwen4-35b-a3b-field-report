@@ -1,6 +1,6 @@
 # 1. 모델 구조와 서빙 설정
 
-[← 처음으로](../README.md) · [2. 속도와 긴 맥락 →](02-speed-and-long-context.md)
+[← 처음으로](../README.md) · [2. 속도와 긴 맥락 →](02-speed-and-long-context.md) · [English](en/01-model-and-serving.md)
 
 ## 1.1 무엇이 들어 있나
 

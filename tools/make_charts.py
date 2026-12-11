@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """문서에 들어가는 차트(SVG)를 만든다. 표준 라이브러리만 쓴다.
 
-    python3 tools/make_charts.py      # images/*.svg, images/*-dark.svg
+    python3 tools/make_charts.py      # images/*.svg, images/*-dark.svg (한국어)
+                                      # images/en/*.svg, images/en/*-dark.svg (English)
 
 밝은 판과 어두운 판을 함께 만들고, 문서에서는 <picture>로 GitHub 테마에 맞춰 고른다.
 수치는 data/ 와 docs/ 본문에 적힌 실측값이다.
@@ -23,6 +24,74 @@ THEMES = {
 }
 FONT = "Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif"
 
+LANG = "ko"
+
+# English labels for the en/ variants. Exact strings first, then patterns.
+EN = {
+    "한 요청 생성 속도 (토큰/초)": "Single-stream generation speed (tok/s)",
+    "GPU1 RTX PRO 5000 48GB 한 장 · 짧은 글 1,024토큰 생성 · 각 모델의 가장 빠른 실사용 설정": "One RTX PRO 5000 48GB · 1,024-token output · fastest practical config per model",
+    "NVFP4 · CUDA 그래프": "NVFP4 · CUDA graphs",
+    "Qwen3.8-27B는 같은 장비에서 CUDA 그래프를 끄면 약 19토큰/초였다. 측정 스크립트는 모델마다 조금씩 다르다(본문 참고).": "Qwen3.8-27B ran at ~19 tok/s with CUDA graphs off. Measurement scripts differ slightly per model (see text).",
+    "동시 8개 요청의 합계 생성 속도 (토큰/초)": "Aggregate generation speed, 8 concurrent requests (tok/s)",
+    "같은 GPU 한 장 · 요청마다 1,024토큰": "Same single GPU · 1,024 tokens per request",
+    "Qwen3.8-27B는 동시 처리 측정 기록이 없다.": "No concurrency measurement exists for Qwen3.8-27B.",
+    "한국어 10문항을 모두 답하는 데 걸린 시간 (초)": "Time to answer all 10 Korean questions (s)",
+    "같은 문항 · 온도 0.6 · 생각 켬 · 한 문항씩 차례로": "Same questions · temperature 0.6 · thinking on · one at a time",
+    "2문항은 한도 32K로 다시": "2 items re-run with a 32K limit",
+    "Qwen3.8-27B는 이메일 한 통에 14분, 맞춤법 문항은 끝내 답을 내지 못했다.": "Qwen3.8-27B spent 14 min on one email and never answered the spelling item.",
+    "긴 코드 묶음 질문: 입력 길이와 답까지 걸린 시간": "Long code-dump questions: input length vs. time to answer",
+    "같은 문제 3개(계산 추적·버그 수정·호출 위치 찾기) · 점은 모두 3/3 정답 · 토큰 수는 모델마다 토크나이저가 달라 조금 다르다": "Same 3 questions (trace a value, fix a bug, find call sites) · every point scored 3/3 · token counts differ slightly by tokenizer",
+    "입력 토큰": "input tokens",
+    "초": "s",
+    "Qwen3.8-27B 한계 262K": "Qwen3.8-27B limit 262K",
+    "신의눈 운영 중 Qwen4 출력 속도 (시간 평균, 토큰/초)": "Qwen4 output rate in production (hourly mean, tok/s)",
+    "2026-12-06 06시 ~ 12-11 09시 · 한 시간 동안 받은 출력 토큰 ÷ 3,600 · 생각 토큰 포함 · 0은 그 시간 호출 없음": "2026-12-06 06:00 – 12-11 09:00 KST · output tokens per hour ÷ 3,600 · includes thinking · 0 = no calls that hour",
+    "선별 triage": "triage", "심층 조사원": "deep-research agent", "추출 extract": "extract",
+    "집중 확장 dive": "dive", "공시 검토": "filing review", "전략 점검 director": "director", "분석 analyze": "analyze",
+    "한국어 답에 중국어 등 외국 문자가 섞여 고쳐야 했던 비율 (%)": "Share of Korean answers that needed foreign-script fixes (%)",
+    "신의눈 실운영 · 위에서 아래로 출력이 길어진다 · 고치기 호출 수 ÷ 원래 호출 수": "Production · output gets longer top to bottom · fix calls ÷ original calls",
+    "한 답에 여러 곳이 섞여도 고치기는 한 번 부른다. 고친 곳 40,319곳 중 남은 곳은 11곳뿐(99.97%).": "One fix call per answer however many spots. Of 40,319 spots, only 11 were left unfixed (99.97%).",
+    "MTP 추측 토큰 3개의 위치별 채택률 (%)": "MTP draft acceptance by position (%)",
+    "vLLM 지표 · 12-10 재시작 뒤 누적 · 추측 1,447만 토큰": "vLLM metrics · cumulative since 12-10 restart · 14.47M draft tokens",
+    "첫째 추측": "1st draft", "둘째 추측": "2nd draft", "셋째 추측": "3rd draft",
+    "한 번의 계산으로 평균 2.43토큰을 내는 셈이다(1 + 채택 1.43).": "On average each forward pass emits 2.43 tokens (1 + 1.43 accepted).",
+    "가중치": "weights", "KV 캐시": "KV cache", "기타": "other",
+    "본체 RAM 96GB": "Host RAM 96GB", "n-gram 표(고정)": "n-gram table (pinned)", "그 밖 Qwen4": "other Qwen4",
+    "Qwen4가 차지하는 메모리 (GiB)": "Memory taken by Qwen4 (GiB)",
+    "vLLM 시작 기록 · gpuq 실측 · max-num-seqs 32 기준": "vLLM startup log · scheduler measurement · max-num-seqs 32",
+    "n-gram 표는 SSD로 옮길 수도 있다(disk_offload) — 그때 RAM은 약 5GiB + 회수 가능한 파일 캐시.": "The n-gram table can move to SSD (disk_offload) — then RAM is ~5GiB + reclaimable page cache.",
+    "생각을 켜면 얼마나 느려지나 — 응답 시간 중앙값 (초)": "Cost of thinking — median response time (s)",
+    "신의눈 실운영 87,680회 · 생각 끔 80,648회 / 켬 6,763회": "87,680 production calls · thinking off 80,648 / on 6,763",
+    "생각 끔": "thinking off", "생각 켬": "thinking on",
+    "켠 쪽은 계획·전략·분석처럼 원래 긴 일이 많아 일의 종류 차이도 섞여 있다.": "Thinking-on calls are mostly long tasks (planning, strategy, analysis), so task type is mixed in.",
+}
+EN_RE = [
+    (r"^1개당 약 (\d+)$", r"≈\1 per stream"),
+    (r"^평균 출력 ([\d,]+)토큰$", r"avg output \1 tok"),
+    (r"^([\d,.]+)초$", r"\1 s"),
+    (r"^(.+) · ([\d,.]+)초$", r"\1 · \2 s"),
+    (r"^최고 ([\d,]+) \((\d+)/(\d+) (\d+)시\)$", r"peak \1 (\2/\3 \4:00)"),
+    (r"^(.+) (\d+\.\d) / ([\d.]+)$", r"\1 \2 / \3"),
+]
+
+
+def T(text):
+    if LANG == "ko":
+        return text
+    import re as _re
+    t = str(text)
+    if t in EN:
+        return EN[t]
+    for pat, rep in EN_RE:
+        if _re.match(pat, t):
+            return _re.sub(pat, rep, t)
+    m = _re.match(r"^(.*?) ([\d.]+)$", t)          # 「가중치 24.8」 같은 칸 이름 + 값
+    if m and m.group(1) in EN:
+        return f"{EN[m.group(1)]} {m.group(2)}"
+    if _re.search("[가-힣]", t):
+        raise SystemExit(f"번역 없음: {t}")
+    return t
+
 
 def fmt(v, dec=0):
     if isinstance(v, str):
@@ -41,7 +110,7 @@ class Svg:
     def text(self, x, y, s, size=13, color="t1", anchor="start", weight=400):
         c = self.th.get(color, color)
         self.add(f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" fill="{c}" '
-                 f'text-anchor="{anchor}" font-weight="{weight}">{escape(str(s))}</text>')
+                 f'text-anchor="{anchor}" font-weight="{weight}">{escape(T(s))}</text>')
 
     def line(self, x1, y1, x2, y2, color="grid", width=1, dash=None):
         c = self.th.get(color, color)
@@ -76,7 +145,9 @@ class Svg:
         body = "\n".join(self.parts)
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.w}" height="{self.h}" '
                f'viewBox="0 0 {self.w} {self.h}" font-family="{FONT}">\n{body}\n</svg>\n')
-        with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
+        d = OUT if LANG == "ko" else os.path.join(OUT, "en")
+        os.makedirs(d, exist_ok=True)
+        with open(os.path.join(d, name), "w", encoding="utf-8") as f:
             f.write(svg)
 
 
@@ -277,7 +348,8 @@ def memory():
                 ww = v * scale
                 s.add(f'<rect x="{x:.1f}" y="{y}" width="{max(ww - 2, 1):.1f}" height="24" fill="{th[col]}"/>')
                 if ww > 70:
-                    s.add(f'<text x="{x + 8:.1f}" y="{y + 16.5:.1f}" font-size="12" fill="#ffffff" font-weight="600">{escape(name)} {v}</text>')
+                    lbl = escape(T(name + ' ' + str(v)))
+                    s.add(f'<text x="{x + 8:.1f}" y="{y + 16.5:.1f}" font-size="12" fill="#ffffff" font-weight="600">{lbl}</text>')
                 else:
                     s.text(x + ww / 2, y + 40, f"{name} {v}", size=11, color="t2", anchor="middle")
                 x += ww
@@ -297,6 +369,7 @@ def think_latency():
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
-    for f in (speed_single, speed_concurrent, ko_time, longctx, hourly, mix_rate, mtp, memory, think_latency):
-        f()
+    for LANG in ("ko", "en"):
+        for f in (speed_single, speed_concurrent, ko_time, longctx, hourly, mix_rate, mtp, memory, think_latency):
+            f()
     print("ok", sorted(os.listdir(OUT)))

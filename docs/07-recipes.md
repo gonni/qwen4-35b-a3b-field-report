@@ -1,6 +1,6 @@
 # 7. 쓰는 법 요약
 
-[← 6. Qwen3.8-27B와 비교](06-vs-qwen3.8-27b.md) · [처음으로](../README.md)
+[← 6. Qwen3.8-27B와 비교](06-vs-qwen3.8-27b.md) · [처음으로](../README.md) · [English](en/07-recipes.md)
 
 8일 동안 정착한 설정과 호출 방식을 한곳에 모았습니다.
 

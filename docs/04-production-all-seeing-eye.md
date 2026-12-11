@@ -1,6 +1,6 @@
 # 4. 실운영: 신의눈 8만 7천 회
 
-[← 3. 품질](03-quality.md) · [처음으로](../README.md) · [5. 약점과 우회책 →](05-weaknesses-and-fixes.md)
+[← 3. 품질](03-quality.md) · [처음으로](../README.md) · [5. 약점과 우회책 →](05-weaknesses-and-fixes.md) · [English](en/04-production-all-seeing-eye.md)
 
 **신의눈(all-seeing-eye)** 은 공개 자료(기사·공시·블로그·SNS)를 모아 지식 그래프를 만들고, 그 그래프에서 눈여겨볼 연결을 찾아 다시 추적하고, 보고서를 쓰는 개인 조사 도구입니다.
 **판단은 모두 Qwen4가 합니다.** 큰 모델(Claude)은 고장 조사와 구조 수정만 맡았습니다.

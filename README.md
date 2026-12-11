@@ -1,6 +1,6 @@
 # Qwen4-35B-A3B 실사용 기술 보고서
 
-> **한국어** · [English summary](README.en.md)
+> **한국어** · [English](README.en.md)
 >
 > 작성 2026-12-11 · gonni (자료 집계·초안: Claude) · 기간 2026-12-04 ~ 12-11 (8일)
 > 앞선 기록: [Inkling 2 Mini로 게임을 만든 일주일](https://github.com/gonni/inkling-2-mini-report) · [Qwen4-35B-A3B로 게임을 다시 만든 하루](https://github.com/gonni/qwen4-35b-a3b-game-report)

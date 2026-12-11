@@ -1,6 +1,6 @@
 # 5. 약점과 우회책
 
-[← 4. 실운영](04-production-all-seeing-eye.md) · [처음으로](../README.md) · [6. Qwen3.8-27B와 비교 →](06-vs-qwen3.8-27b.md)
+[← 4. 실운영](04-production-all-seeing-eye.md) · [처음으로](../README.md) · [6. Qwen3.8-27B와 비교 →](06-vs-qwen3.8-27b.md) · [English](en/05-weaknesses-and-fixes.md)
 
 여러 프로젝트에서 되풀이해 나온 약점과, 실제로 효과를 본 처방입니다. 위에 있을수록 자주 만났습니다.
 

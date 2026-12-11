@@ -1,6 +1,6 @@
 # 2. 속도와 긴 맥락
 
-[← 1. 모델 구조와 서빙 설정](01-model-and-serving.md) · [처음으로](../README.md) · [3. 품질 →](03-quality.md)
+[← 1. 모델 구조와 서빙 설정](01-model-and-serving.md) · [처음으로](../README.md) · [3. 품질 →](03-quality.md) · [English](en/02-speed-and-long-context.md)
 
 ## 2.1 한 요청 속도
 

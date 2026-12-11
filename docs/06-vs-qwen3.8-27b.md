@@ -1,6 +1,6 @@
 # 6. Qwen3.8-27B와 비교
 
-[← 5. 약점과 우회책](05-weaknesses-and-fixes.md) · [처음으로](../README.md) · [7. 쓰는 법 요약 →](07-recipes.md)
+[← 5. 약점과 우회책](05-weaknesses-and-fixes.md) · [처음으로](../README.md) · [7. 쓰는 법 요약 →](07-recipes.md) · [English](en/06-vs-qwen3.8-27b.md)
 
 Qwen3.8-27B는 11월까지 같은 장비에서 쓰던 Qwen 계열 모델입니다. 같은 GPU(RTX PRO 5000 48GB)에서 같은 문항으로 잰 값만 나란히 놓았습니다.
 

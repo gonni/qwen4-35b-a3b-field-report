@@ -1,6 +1,6 @@
 # 3. 품질: 한국어 · 코딩 · 도구 · 그림
 
-[← 2. 속도와 긴 맥락](02-speed-and-long-context.md) · [처음으로](../README.md) · [4. 실운영 →](04-production-all-seeing-eye.md)
+[← 2. 속도와 긴 맥락](02-speed-and-long-context.md) · [처음으로](../README.md) · [4. 실운영 →](04-production-all-seeing-eye.md) · [English](en/03-quality.md)
 
 ## 3.1 한국어 10문항
 
