@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="268" viewBox="0 0 760 268" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<text x="24.0" y="34.0" font-size="17" fill="#191919" text-anchor="start" font-weight="700">동시 8개 요청의 합계 생성 속도 (토큰/초)</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#666666" text-anchor="start" font-weight="400">같은 GPU 한 장 · 요청마다 1,024토큰</text>
+<line x1="214.0" y1="76.0" x2="214.0" y2="194.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="214.0" y="218.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">0</text>
+<line x1="389.4" y1="76.0" x2="389.4" y2="194.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="389.4" y="218.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">500</text>
+<line x1="564.8" y1="76.0" x2="564.8" y2="194.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="564.8" y="218.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">1,000</text>
+<text x="202.0" y="100.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Inkling 2 Mini</text>
+<path d="M214.0,84.0 h115.3 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-115.3 z" fill="#00b894"/>
+<text x="341.3" y="100.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">340</text>
+<text x="202.0" y="118.0" font-size="10.5" fill="#666666" text-anchor="end" font-weight="400">1개당 약 43</text>
+<text x="202.0" y="140.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Qwen4 W4A4</text>
+<path d="M214.0,124.0 h355.5 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-355.5 z" fill="#6a4ce2"/>
+<text x="581.5" y="140.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">1,025</text>
+<text x="202.0" y="158.0" font-size="10.5" fill="#666666" text-anchor="end" font-weight="400">1개당 약 131</text>
+<text x="202.0" y="180.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Qwen4 W4A16</text>
+<path d="M214.0,164.0 h409.2 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-409.2 z" fill="#257de0"/>
+<text x="635.2" y="180.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">1,178</text>
+<text x="202.0" y="198.0" font-size="10.5" fill="#666666" text-anchor="end" font-weight="400">1개당 약 152</text>
+<line x1="214.0" y1="76.0" x2="214.0" y2="194.0" stroke="#bdbdbd" stroke-width="1"/>
+<text x="24.0" y="252.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">Qwen3.8-27B는 동시 처리 측정 기록이 없다.</text>
+</svg>
