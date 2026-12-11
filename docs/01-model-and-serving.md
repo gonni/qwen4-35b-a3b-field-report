@@ -81,10 +81,7 @@ command:
 
 ## 1.4 메모리를 어디에 쓰나
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../images/memory-dark.svg">
-  <img src="../images/memory.svg" alt="GPU1 VRAM 47.8GiB 중 가중치 24.8, KV 캐시 16.6, 기타 2.1. 본체 RAM 91.9GiB 중 n-gram 표 20.5, 그 밖 Qwen4 16.5" width="760">
-</picture>
+<img src="../images/memory.svg" alt="GPU1 VRAM 47.8GiB 중 가중치 24.8, KV 캐시 16.6, 기타 2.1. 본체 RAM 91.9GiB 중 n-gram 표 20.5, 그 밖 Qwen4 16.5" width="760">
 
 - **VRAM은 넉넉합니다.** 가중치 24.8GiB에 KV 16.6GiB를 얹어도 43.5GiB. KV 16.6GiB가 약 224만 토큰 자리라, 1M 요청 두 개가 동시에 들어갑니다.
 - **본체 RAM이 먼저 모자랍니다.** n-gram 표가 고정(pinned) 메모리로 올라가 스왑도 안 됩니다. Qwen4 하나가 RAM 약 37GiB를 쥡니다.

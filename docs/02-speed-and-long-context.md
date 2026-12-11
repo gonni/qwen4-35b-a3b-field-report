@@ -4,10 +4,7 @@
 
 ## 2.1 한 요청 속도
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../images/speed-single-dark.svg">
-  <img src="../images/speed-single.svg" alt="한 요청 생성 속도 비교" width="760">
-</picture>
+<img src="../images/speed-single.svg" alt="한 요청 생성 속도 비교" width="760">
 
 | 모델 | 한 요청 생성 | 측정 |
 | --- | ---: | --- |
@@ -21,27 +18,18 @@
 
 ## 2.2 동시 처리
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../images/speed-concurrent-dark.svg">
-  <img src="../images/speed-concurrent.svg" alt="동시 8개 합계 생성 속도: Inkling 340, Qwen4 W4A4 1,025, W4A16 1,178" width="760">
-</picture>
+<img src="../images/speed-concurrent.svg" alt="동시 8개 합계 생성 속도: Inkling 340, Qwen4 W4A4 1,025, W4A16 1,178" width="760">
 
 - 동시 8개에서 합계 **1,178토큰/초**, 한 요청당 152토큰/초입니다. 혼자 돌 때(247)의 60%를 유지합니다.
 - 신의눈 실운영에서 한 시간 평균 출력이 가장 높았던 때는 **1,413토큰/초**(생각 토큰 포함)였습니다. 그 시간 입력은 초당 2,358토큰, 호출 1,164회.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../images/ase-hourly-dark.svg">
-  <img src="../images/ase-hourly.svg" alt="신의눈 운영 5일간 시간별 평균 출력 속도. 최고 1,413토큰/초" width="760">
-</picture>
+<img src="../images/ase-hourly.svg" alt="신의눈 운영 5일간 시간별 평균 출력 속도. 최고 1,413토큰/초" width="760">
 
 ## 2.3 MTP 추측 디코딩
 
 MTP 층이 다음 토큰 3개를 미리 추측하고, 본 모델이 한 번에 검사합니다. 맞은 만큼 공짜로 얻습니다.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../images/mtp-accept-dark.svg">
-  <img src="../images/mtp-accept.svg" alt="MTP 추측 위치별 채택률: 첫째 84.1%, 둘째 43.6%, 셋째 15.2%" width="760">
-</picture>
+<img src="../images/mtp-accept.svg" alt="MTP 추측 위치별 채택률: 첫째 84.1%, 둘째 43.6%, 셋째 15.2%" width="760">
 
 - 실운영 누적(추측 1,447만 토큰) 기준 **한 번 계산에 평균 2.43토큰**을 냅니다.
 - 셋째 추측은 15%만 맞습니다. 추측을 2개로 줄여도 손해가 작을 것으로 보이지만 따로 재지는 않았습니다.
@@ -70,10 +58,7 @@ Qwen3.8-27B·Inkling 2 Mini와 **같은 문항**입니다.
 - **Q2 버그 수정:** 30% 지점 함수를 고쳐 실제로 실행해 4가지 경우를 시험
 - **Q3 호출 위치:** 5%·45%·95% 지점의 호출 파일 3개를 빠짐없이
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../images/longctx-dark.svg">
-  <img src="../images/longctx.svg" alt="입력 길이별 답까지 걸린 시간" width="760">
-</picture>
+<img src="../images/longctx.svg" alt="입력 길이별 답까지 걸린 시간" width="760">
 
 | 모델 | 입력 | 점수 | 생각 토큰 | 걸린 시간 |
 | --- | ---: | :---: | ---: | ---: |
@@ -92,10 +77,7 @@ Qwen3.8-27B·Inkling 2 Mini와 **같은 문항**입니다.
 
 `chat_template_kwargs.enable_thinking`으로 켜고 끌 수 있습니다. 켜면 품질이 오르는 일도 있지만 시간이 크게 늘고, 출력 한도를 생각이 먹어 버리는 일이 생깁니다.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../images/think-latency-dark.svg">
-  <img src="../images/think-latency.svg" alt="생각 끔 중앙값 3.5초, 생각 켬 83.7초" width="760">
-</picture>
+<img src="../images/think-latency.svg" alt="생각 끔 중앙값 3.5초, 생각 켬 83.7초" width="760">
 
 | | 호출 수 | 응답 시간 중앙값 | 평균 출력 |
 | --- | ---: | ---: | ---: |

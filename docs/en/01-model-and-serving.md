@@ -81,10 +81,7 @@ command:
 
 ## 1.4 Where the memory goes
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../images/en/memory-dark.svg">
-  <img src="../../images/en/memory.svg" alt="Of 47.8GiB GPU1 VRAM: weights 24.8, KV cache 16.6, other 2.1. Of 91.9GiB host RAM: n-gram table 20.5, other Qwen4 16.5" width="760">
-</picture>
+<img src="../../images/en/memory.svg" alt="Of 47.8GiB GPU1 VRAM: weights 24.8, KV cache 16.6, other 2.1. Of 91.9GiB host RAM: n-gram table 20.5, other Qwen4 16.5" width="760">
 
 - **VRAM is plentiful.** Weights 24.8GiB plus KV 16.6GiB is 43.5GiB. 16.6GiB of KV is room for about 2.24M tokens — two 1M requests fit at once.
 - **Host RAM runs out first.** The n-gram table is loaded as pinned memory and cannot be swapped. A single Qwen4 holds about 37GiB of RAM.

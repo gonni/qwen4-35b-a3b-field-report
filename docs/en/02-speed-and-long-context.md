@@ -4,10 +4,7 @@
 
 ## 2.1 Single-request speed
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../images/en/speed-single-dark.svg">
-  <img src="../../images/en/speed-single.svg" alt="Single-request generation speed comparison" width="760">
-</picture>
+<img src="../../images/en/speed-single.svg" alt="Single-request generation speed comparison" width="760">
 
 | Model | Single-request generation | How measured |
 | --- | ---: | --- |
@@ -21,27 +18,18 @@
 
 ## 2.2 Concurrency
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../images/en/speed-concurrent-dark.svg">
-  <img src="../../images/en/speed-concurrent.svg" alt="Aggregate speed with 8 concurrent requests: Inkling 340, Qwen4 W4A4 1,025, W4A16 1,178" width="760">
-</picture>
+<img src="../../images/en/speed-concurrent.svg" alt="Aggregate speed with 8 concurrent requests: Inkling 340, Qwen4 W4A4 1,025, W4A16 1,178" width="760">
 
 - With 8 at once: **1,178 tok/s** in total, 152 tok/s per request — 60% of the solo speed (247).
 - In all-seeing-eye production the highest hourly mean output was **1,413 tok/s** (including thinking tokens). That hour also had 2,358 input tok/s and 1,164 calls.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../images/en/ase-hourly-dark.svg">
-  <img src="../../images/en/ase-hourly.svg" alt="Hourly mean output rate over 5 days of production; peak 1,413 tok/s" width="760">
-</picture>
+<img src="../../images/en/ase-hourly.svg" alt="Hourly mean output rate over 5 days of production; peak 1,413 tok/s" width="760">
 
 ## 2.3 MTP speculative decoding
 
 The MTP layer drafts the next 3 tokens and the main model checks them in one pass. Every accepted draft is a free token.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../images/en/mtp-accept-dark.svg">
-  <img src="../../images/en/mtp-accept.svg" alt="MTP acceptance by position: 1st 84.1%, 2nd 43.6%, 3rd 15.2%" width="760">
-</picture>
+<img src="../../images/en/mtp-accept.svg" alt="MTP acceptance by position: 1st 84.1%, 2nd 43.6%, 3rd 15.2%" width="760">
 
 - Cumulative over production traffic (14.47M draft tokens): **2.43 tokens per forward pass** on average.
 - The 3rd draft is accepted only 15% of the time. Dropping to 2 drafts would probably cost little, but we didn't measure it.
@@ -70,10 +58,7 @@ These are **the same questions** we gave Qwen3.8-27B and Inkling 2 Mini.
 - **Q2 fix a bug:** fix a function at the 30% mark, then actually run it on 4 cases
 - **Q3 find call sites:** list all 3 calling files at the 5%, 45% and 95% marks
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../images/en/longctx-dark.svg">
-  <img src="../../images/en/longctx.svg" alt="Time to answer by input length" width="760">
-</picture>
+<img src="../../images/en/longctx.svg" alt="Time to answer by input length" width="760">
 
 | Model | Input | Score | Thinking tokens | Time |
 | --- | ---: | :---: | ---: | ---: |
@@ -92,10 +77,7 @@ These are **the same questions** we gave Qwen3.8-27B and Inkling 2 Mini.
 
 Thinking is toggled with `chat_template_kwargs.enable_thinking`. Turning it on sometimes improves quality, but time grows a lot, and thinking can eat the entire output budget.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../images/en/think-latency-dark.svg">
-  <img src="../../images/en/think-latency.svg" alt="Median: thinking off 3.5 s, thinking on 83.7 s" width="760">
-</picture>
+<img src="../../images/en/think-latency.svg" alt="Median: thinking off 3.5 s, thinking on 83.7 s" width="760">
 
 | | Calls | Median response time | Mean output |
 | --- | ---: | ---: | ---: |

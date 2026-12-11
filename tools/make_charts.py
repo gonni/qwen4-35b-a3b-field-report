@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """문서에 들어가는 차트(SVG)를 만든다. 표준 라이브러리만 쓴다.
 
-    python3 tools/make_charts.py      # images/*.svg, images/*-dark.svg (한국어)
-                                      # images/en/*.svg, images/en/*-dark.svg (English)
+    python3 tools/make_charts.py      # images/*.svg (한국어)
+                                      # images/en/*.svg (English)
 
-밝은 판과 어두운 판을 함께 만들고, 문서에서는 <picture>로 GitHub 테마에 맞춰 고른다.
+흰 바탕 카드를 깐 한 판만 만든다. <picture>로 밝은/어두운 판을 고르면 GitHub 테마가 아니라
+OS 설정을 따라가서, 둘이 다르면 흰 바탕에 밝은 글자가 뜨는 일이 있었다(2026-12-11).
 수치는 data/ 와 docs/ 본문에 적힌 실측값이다.
 """
 import csv
@@ -18,9 +19,6 @@ THEMES = {
     "light": dict(t1="#191919", t2="#666666", grid="#e6e6e6", base="#bdbdbd",
                   blue="#257de0", orange="#f47230", aqua="#00b894", violet="#6a4ce2",
                   gray="#b8b8b8", wash=0.10, track="#f2f2f2"),
-    "dark": dict(t1="#efefef", t2="#9c9c9c", grid="#30363d", base="#555555",
-                 blue="#338ced", orange="#e76624", aqua="#00a888", violet="#9887ef",
-                 gray="#5c5c5c", wash=0.16, track="#21262d"),
 }
 FONT = "Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif"
 
@@ -142,7 +140,9 @@ class Svg:
         self.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}"/>')
 
     def save(self, name):
-        body = "\n".join(self.parts)
+        bg = (f'<rect x="0.5" y="0.5" width="{self.w - 1}" height="{self.h - 1}" rx="10" '
+              f'fill="#ffffff" stroke="#d0d7de"/>')
+        body = bg + "\n" + "\n".join(self.parts)
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.w}" height="{self.h}" '
                f'viewBox="0 0 {self.w} {self.h}" font-family="{FONT}">\n{body}\n</svg>\n')
         d = OUT if LANG == "ko" else os.path.join(OUT, "en")
@@ -237,11 +237,11 @@ def longctx():
         "Qwen4-35B-A3B": ("blue", [(33871, 6.3), (807203, 64.9), (995363, 105.1)]),
     }
     for mode, th in THEMES.items():
-        w, h = 760, 400
+        w, h = 760, 430
         s = Svg(w, h, th)
         header(s, "긴 코드 묶음 질문: 입력 길이와 답까지 걸린 시간",
                "같은 문제 3개(계산 추적·버그 수정·호출 위치 찾기) · 점은 모두 3/3 정답 · 토큰 수는 모델마다 토크나이저가 달라 조금 다르다")
-        x0, x1, y0, y1 = 80, w - 40, h - 60, 90
+        x0, x1, y0, y1 = 80, w - 40, h - 60, 120
         xmax, ymax = 1_050_000, 750
         X = lambda v: x0 + v / xmax * (x1 - x0)
         Y = lambda v: y0 - v / ymax * (y0 - y1)
@@ -267,12 +267,12 @@ def longctx():
         s.text(X(33871) + 10, Y(6.3) - 8, "34K · 6초", size=11.5)
         s.text(X(807203) - 6, Y(64.9) - 10, "807K · 65초", size=11.5, anchor="end")
         s.text(X(995363) - 6, Y(105.1) - 12, "995K · 105초", size=11.5, anchor="end")
-        # 범례
-        lx = w - 270
-        for i, (name, (col, _)) in enumerate(pts.items()):
-            yy = 76 + i * 18
-            s.line(lx, yy - 4, lx + 18, yy - 4, color=col, width=2)
-            s.text(lx + 24, yy, name, size=12)
+        # 범례: 부제 아래 가로 한 줄(그래프 안 라벨과 겹치지 않게)
+        lx = 24
+        for name, (col, _) in pts.items():
+            s.line(lx, 80, lx + 18, 80, color=col, width=2)
+            s.text(lx + 24, 84, name, size=12)
+            lx += 24 + 8 * len(name) + 28
         s.save("longctx" + ("" if mode == "light" else "-dark") + ".svg")
 
 

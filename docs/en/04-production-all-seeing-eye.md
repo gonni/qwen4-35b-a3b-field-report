@@ -103,10 +103,7 @@ pie showData
 
 This is where the tool needed the most care.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../images/en/mix-rate-dark.svg">
-  <img src="../../images/en/mix-rate.svg" alt="Foreign-script leak rate by task: triage 6%, agent 10%, extract 41%, dive 69%, filing review 65%, director 91%, analyze 68%" width="760">
-</picture>
+<img src="../../images/en/mix-rate.svg" alt="Foreign-script leak rate by task: triage 6%, agent 10%, extract 41%, dive 69%, filing review 65%, director 91%, analyze 68%" width="760">
 
 - **The longer the output, the more leaks.** 300-token triage: 6%. Director passes of 10K+ tokens: 91%.
 - Of **40,319 leaked spots, only 11 were left unfixed** (99.97%).

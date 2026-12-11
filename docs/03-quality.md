@@ -23,10 +23,7 @@
 | **외국 문자가 섞인 답** | 0 | 0 | **6 / 10** | |
 | **10문항 전체 시간** | 6분 48초 | 26분 49초 | **2분 10초** | |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../images/ko10-time-dark.svg">
-  <img src="../images/ko10-time.svg" alt="한국어 10문항 전체 시간: Qwen3.8-27B 1,609초, Inkling 408초, Qwen4 130초" width="760">
-</picture>
+<img src="../images/ko10-time.svg" alt="한국어 10문항 전체 시간: Qwen3.8-27B 1,609초, Inkling 408초, Qwen4 130초" width="760">
 
 **읽는 법**
 - **내용**은 Qwen3.8-27B와 거의 같은 수준입니다. 문장이 자연스럽고 존댓말·보고서체 같은 문체 지시도 잘 따릅니다.

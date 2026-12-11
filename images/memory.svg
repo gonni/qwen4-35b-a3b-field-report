@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<rect x="0.5" y="0.5" width="759" height="249" rx="10" fill="#ffffff" stroke="#d0d7de"/>
 <text x="24.0" y="34.0" font-size="17" fill="#191919" text-anchor="start" font-weight="700">Qwen4가 차지하는 메모리 (GiB)</text>
 <text x="24.0" y="56.0" font-size="12.5" fill="#666666" text-anchor="start" font-weight="400">vLLM 시작 기록 · gpuq 실측 · max-num-seqs 32 기준</text>
 <text x="158.0" y="112.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">GPU1 VRAM 48GB</text>

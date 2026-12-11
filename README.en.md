@@ -41,15 +41,9 @@ These are not benchmark scores — they are **results from giving it real work**
 | Bulk short classification and extraction | Image input — only pairwise comparison is usable | "Is there a defect?" judgments on images |
 | Prefix cache hits (87%) | | Self-checks and completion judgment as an agent |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/en/speed-single-dark.svg">
-  <img src="images/en/speed-single.svg" alt="Single-stream generation: Qwen3.8-27B 67, Inkling 2 Mini 143, Qwen4 W4A4 203, Qwen4 W4A16 247 tok/s" width="760">
-</picture>
+<img src="images/en/speed-single.svg" alt="Single-stream generation: Qwen3.8-27B 67, Inkling 2 Mini 143, Qwen4 W4A4 203, Qwen4 W4A16 247 tok/s" width="760">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/en/longctx-dark.svg">
-  <img src="images/en/longctx.svg" alt="Time to answer by input length: Qwen4 105 s at 995K tokens, Inkling 685 s at 1.02M, Qwen3.8-27B 290 s at 249K" width="760">
-</picture>
+<img src="images/en/longctx.svg" alt="Time to answer by input length: Qwen4 105 s at 995K tokens, Inkling 685 s at 1.02M, Qwen3.8-27B 290 s at 249K" width="760">
 
 ---
 

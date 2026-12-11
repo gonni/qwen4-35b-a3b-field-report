@@ -41,15 +41,9 @@ Qwen4-35B-A3B가 공개된 날부터 8일 동안, **GPU 한 장(RTX PRO 5000 48G
 | 짧은 분류·추출의 대량 처리 | 그림 입력 — 둘 비교만 쓸 만함 | 그림 결함 「있다/없다」 판정 |
 | 접두사 캐시 적중(87%) | | 에이전트의 자기 점검·완료 판단 |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/speed-single-dark.svg">
-  <img src="images/speed-single.svg" alt="한 요청 생성 속도: Qwen3.8-27B 67, Inkling 2 Mini 143, Qwen4 W4A4 203, Qwen4 W4A16 247 토큰/초" width="760">
-</picture>
+<img src="images/speed-single.svg" alt="한 요청 생성 속도: Qwen3.8-27B 67, Inkling 2 Mini 143, Qwen4 W4A4 203, Qwen4 W4A16 247 토큰/초" width="760">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/longctx-dark.svg">
-  <img src="images/longctx.svg" alt="입력 길이별 답까지 걸린 시간: Qwen4는 99.5만 토큰에서 105초, Inkling은 102만 토큰에서 685초, Qwen3.8-27B는 24.9만 토큰에서 290초" width="760">
-</picture>
+<img src="images/longctx.svg" alt="입력 길이별 답까지 걸린 시간: Qwen4는 99.5만 토큰에서 105초, Inkling은 102만 토큰에서 685초, Qwen3.8-27B는 24.9만 토큰에서 290초" width="760">
 
 ---
 

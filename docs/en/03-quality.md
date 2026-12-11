@@ -23,10 +23,7 @@ Same conditions: temperature 0.6, top_p 0.95, thinking on (default), 8,192-token
 | **Answers with foreign script** | 0 | 0 | **6 / 10** | |
 | **Total time for all 10** | 6 min 48 s | 26 min 49 s | **2 min 10 s** | |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../images/en/ko10-time-dark.svg">
-  <img src="../../images/en/ko10-time.svg" alt="Total time for 10 Korean questions: Qwen3.8-27B 1,609 s, Inkling 408 s, Qwen4 130 s" width="760">
-</picture>
+<img src="../../images/en/ko10-time.svg" alt="Total time for 10 Korean questions: Qwen3.8-27B 1,609 s, Inkling 408 s, Qwen4 130 s" width="760">
 
 **How to read this**
 - **Content** is about on par with Qwen3.8-27B. The prose is natural and it follows register instructions (polite form, report style) well.

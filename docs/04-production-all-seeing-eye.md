@@ -103,10 +103,7 @@ pie showData
 
 이 도구에서 가장 많은 손이 간 곳입니다.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../images/mix-rate-dark.svg">
-  <img src="../images/mix-rate.svg" alt="용도별 외국 문자 섞임 비율: 선별 6%, 조사원 10%, 추출 41%, 집중 확장 69%, 공시 검토 65%, 전략 점검 91%, 분석 68%" width="760">
-</picture>
+<img src="../images/mix-rate.svg" alt="용도별 외국 문자 섞임 비율: 선별 6%, 조사원 10%, 추출 41%, 집중 확장 69%, 공시 검토 65%, 전략 점검 91%, 분석 68%" width="760">
 
 - **출력이 길수록 많이 섞입니다.** 300토큰짜리 선별은 6%, 1만 토큰이 넘는 전략 점검은 91%.
 - 섞인 곳 **40,319곳 중 고치지 못한 곳은 11곳**(99.97% 고침).
