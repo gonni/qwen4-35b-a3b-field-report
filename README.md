@@ -58,7 +58,7 @@ Qwen4-35B-A3B가 공개된 날부터 8일 동안, **GPU 한 장(RTX PRO 5000 48G
 | [5. 약점과 우회책](docs/05-weaknesses-and-fixes.md) | 언어 섞임, 출력 잘림, 반복, 산수, 판정 — 증상과 처방 |
 | [6. Qwen3.8-27B와 비교](docs/06-vs-qwen3.8-27b.md) | 무엇이 좋아지고 무엇이 그대로인가 |
 | [7. 쓰는 법 요약](docs/07-recipes.md) | 설정값, 호출 방식, 체크리스트 |
-| [8. 한자 제거 로직 정밀 분석](docs/08-hanja-cleanup-deep-dive.md) | 신의눈 보고서에 한자가 0인 까닭 — 감지 범위, 대응표, 정규식 스키마, 운영 수치, 한계 |
+| [8. Qwen4 답에서 한자를 없애는 법](docs/08-hanja-cleanup-deep-dive.md) | 섞인 낱말만 뽑아 뜻을 묻고 코드가 바꿔 넣기 — 그림·수치·따라 하는 코드 |
 
 ---
 

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="560" viewBox="0 0 820 560" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<rect x="0.5" y="0.5" width="819" height="559" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24.0" y="34.0" font-size="17" fill="#191919" text-anchor="start" font-weight="700">한 문장이 고쳐지는 과정</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#666666" text-anchor="start" font-weight="400">실제 기록에 자주 나온 낱말로 만든 예</text>
+<circle cx="45" cy="95" r="13" fill="#d63a3a"/>
+<text x="45.0" y="100.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<text x="66.0" y="100.0" font-size="15" fill="#191919" text-anchor="start" font-weight="700">Qwen4가 쓴 답</text>
+<rect x="32" y="112" width="756" height="44" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="48" y="140" font-size="15" fill="#191919" text-anchor="start">이 계약은 <tspan fill="#d63a3a" font-weight="700">法人</tspan> 명의로 <tspan fill="#d63a3a" font-weight="700">同日</tspan> 체결되었고, 시장 반응은 <tspan fill="#d63a3a" font-weight="700">值得关注</tspan> 수준이었다.</text>
+<line x1="410.0" y1="160.0" x2="410.0" y2="186.0" stroke="#bdbdbd" stroke-width="2"/>
+<path d="M404.0,184 L410.0,192 L416.0,184 z" fill="#bdbdbd"/>
+<circle cx="45" cy="211" r="13" fill="#666666"/>
+<text x="45.0" y="216.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<text x="66.0" y="216.0" font-size="15" fill="#191919" text-anchor="start" font-weight="700">코드가 섞인 낱말만 뽑는다</text>
+<text x="66.0" y="238.0" font-size="12.5" fill="#666666" text-anchor="start" font-weight="400">문장은 보내지 않는다 — 「다시 써라」고 하면 같은 문장을 그대로 돌려줬다</text>
+<rect x="66" y="252" width="58" height="32" rx="8" fill="#fdecec" stroke="#d63a3a"/>
+<text x="95.0" y="273.0" font-size="15" fill="#d63a3a" text-anchor="middle" font-weight="700">法人</text>
+<rect x="136" y="252" width="58" height="32" rx="8" fill="#fdecec" stroke="#d63a3a"/>
+<text x="165.0" y="273.0" font-size="15" fill="#d63a3a" text-anchor="middle" font-weight="700">同日</text>
+<rect x="206" y="252" width="92" height="32" rx="8" fill="#fdecec" stroke="#d63a3a"/>
+<text x="252.0" y="273.0" font-size="15" fill="#d63a3a" text-anchor="middle" font-weight="700">值得关注</text>
+<line x1="410.0" y1="290.0" x2="410.0" y2="316.0" stroke="#bdbdbd" stroke-width="2"/>
+<path d="M404.0,314 L410.0,322 L416.0,314 z" fill="#bdbdbd"/>
+<circle cx="45" cy="341" r="13" fill="#257de0"/>
+<text x="45.0" y="346.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<text x="66.0" y="346.0" font-size="15" fill="#191919" text-anchor="start" font-weight="700">Qwen4가 낱말마다 한국어 대응을 답한다</text>
+<text x="66.0" y="368.0" font-size="12.5" fill="#666666" text-anchor="start" font-weight="400">답 칸은 「한글·숫자·영문만」으로 묶여 있어 한자를 쓸 수 없다(정규식 스키마)</text>
+<rect x="66" y="382" width="138" height="32" rx="8" fill="#eef5fd" stroke="#257de0"/>
+<text x="135.0" y="403" font-size="15" fill="#191919" text-anchor="middle"><tspan fill="#d63a3a" font-weight="700">法人</tspan>  →  <tspan fill="#0a8a5f" font-weight="700">법인</tspan></text>
+<rect x="216" y="382" width="172" height="32" rx="8" fill="#eef5fd" stroke="#257de0"/>
+<text x="302.0" y="403" font-size="15" fill="#191919" text-anchor="middle"><tspan fill="#d63a3a" font-weight="700">同日</tspan>  →  <tspan fill="#0a8a5f" font-weight="700">같은 날</tspan></text>
+<rect x="400" y="382" width="240" height="32" rx="8" fill="#eef5fd" stroke="#257de0"/>
+<text x="520.0" y="403" font-size="15" fill="#191919" text-anchor="middle"><tspan fill="#d63a3a" font-weight="700">值得关注</tspan>  →  <tspan fill="#0a8a5f" font-weight="700">주목할 만한</tspan></text>
+<line x1="410.0" y1="420.0" x2="410.0" y2="446.0" stroke="#bdbdbd" stroke-width="2"/>
+<path d="M404.0,444 L410.0,452 L416.0,444 z" fill="#bdbdbd"/>
+<circle cx="45" cy="471" r="13" fill="#0a8a5f"/>
+<text x="45.0" y="476.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<text x="66.0" y="476.0" font-size="15" fill="#191919" text-anchor="start" font-weight="700">코드가 그 자리에 바꿔 넣는다</text>
+<rect x="32" y="488" width="756" height="44" rx="8" fill="#eaf7f1" stroke="#0a8a5f"/>
+<text x="48" y="516" font-size="15" fill="#191919" text-anchor="start">이 계약은 <tspan fill="#0a8a5f" font-weight="700">법인</tspan> 명의로 <tspan fill="#0a8a5f" font-weight="700">같은 날</tspan> 체결되었고, 시장 반응은 <tspan fill="#0a8a5f" font-weight="700">주목할 만한</tspan> 수준이었다.</text>
+<text x="788.0" y="548.0" font-size="11.5" fill="#666666" text-anchor="end" font-weight="400">나머지 글자는 손대지 않는다 — 사실·숫자·문서 번호가 바뀔 일이 없다</text>
+</svg>

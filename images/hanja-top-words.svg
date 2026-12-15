@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="524" viewBox="0 0 760 524" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<rect x="0.5" y="0.5" width="759" height="523" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24.0" y="34.0" font-size="17" fill="#191919" text-anchor="start" font-weight="700">가장 자주 섞인 낱말 (횟수)</text>
+<text x="24.0" y="56.0" font-size="12.5" fill="#666666" text-anchor="start" font-weight="400">2026-12-06 ~ 12-14 · 한국어에도 있는 말(법인·같은 날)을 중국 글자로 쓰는 일이 많다</text>
+<line x1="254.0" y1="76.0" x2="254.0" y2="474.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="254.0" y="498.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">0</text>
+<line x1="391.3" y1="76.0" x2="391.3" y2="474.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="391.3" y="498.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">500</text>
+<line x1="528.6" y1="76.0" x2="528.6" y2="474.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="528.6" y="498.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">1,000</text>
+<line x1="665.8" y1="76.0" x2="665.8" y2="474.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="665.8" y="498.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">1,500</text>
+<text x="242.0" y="100.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">同日 → 같은 날</text>
+<path d="M254.0,84.0 h348.5 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-348.5 z" fill="#f47230"/>
+<text x="614.5" y="100.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">1,284번</text>
+<text x="242.0" y="140.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">法人 → 법인</text>
+<path d="M254.0,124.0 h199.7 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-199.7 z" fill="#f47230"/>
+<text x="465.7" y="140.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">742번</text>
+<text x="242.0" y="180.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">无任何 → 어떤 것도 없는</text>
+<path d="M254.0,164.0 h129.7 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-129.7 z" fill="#f47230"/>
+<text x="395.7" y="180.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">487번</text>
+<text x="242.0" y="220.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">本人的 → 본인의</text>
+<path d="M254.0,204.0 h108.6 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-108.6 z" fill="#f47230"/>
+<text x="374.6" y="220.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">410번</text>
+<text x="242.0" y="260.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">值得关注 → 주목할 만하다</text>
+<path d="M254.0,244.0 h108.0 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-108.0 z" fill="#f47230"/>
+<text x="374.0" y="260.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">408번</text>
+<text x="242.0" y="300.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">同年 → 같은 해</text>
+<path d="M254.0,284.0 h102.5 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-102.5 z" fill="#f47230"/>
+<text x="368.5" y="300.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">388번</text>
+<text x="242.0" y="340.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">参考价值 → 참고 가치</text>
+<path d="M254.0,324.0 h94.8 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-94.8 z" fill="#f47230"/>
+<text x="360.8" y="340.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">360번</text>
+<text x="242.0" y="380.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">公司的 → 회사의</text>
+<path d="M254.0,364.0 h80.0 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-80.0 z" fill="#f47230"/>
+<text x="346.0" y="380.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">306번</text>
+<text x="242.0" y="420.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">是否存在 → 존재하는지 여부</text>
+<path d="M254.0,404.0 h78.9 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-78.9 z" fill="#f47230"/>
+<text x="344.9" y="420.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">302번</text>
+<text x="242.0" y="460.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">として → 로서</text>
+<path d="M254.0,444.0 h47.6 a4,4 0 0 1 4,4 v14.0 a4,4 0 0 1 -4,4 h-47.6 z" fill="#f47230"/>
+<text x="313.6" y="460.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">188번</text>
+<line x1="254.0" y1="76.0" x2="254.0" y2="474.0" stroke="#bdbdbd" stroke-width="1"/>
+</svg>
