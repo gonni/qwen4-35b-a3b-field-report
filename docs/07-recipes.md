@@ -79,4 +79,4 @@ flowchart LR
 | 동시 처리가 생각보다 느림 | 쓰는 쪽이 다른 자원(예: 임베딩)을 기다리며 LLM 자리를 잡고 있지 않은가 |
 | 서버가 통째로 죽음 | 본체 RAM — 커널 OOM 기록 |
 
-[처음으로](../README.md)
+[처음으로](../README.md) · [8. 한자 제거 로직 정밀 분석 →](08-hanja-cleanup-deep-dive.md)
